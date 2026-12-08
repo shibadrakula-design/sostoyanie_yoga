@@ -24,6 +24,7 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 /* Decorative stars follow their visual anchor instead of a fixed section height. */
+.hero__mobile-break{display:none}
 .club .eyebrow,.club h2,.club__slogan{width:max-content;max-width:100%}
 .star--club-two{top:120px}
 .hero__visual .star--hero-one{left:25%;top:94px}
@@ -48,7 +49,8 @@
   .star--club-one{right:4.29%;top:16px}
   .star--club-two{right:9.71%;top:45px}
   .hero{min-height:950px}
-  .hero__visual{position:relative;inset:auto;width:100%;height:420px;margin-top:86px}
+  .hero__mobile-break{display:block}
+  .hero__visual{position:relative;inset:auto;width:100%;height:420px;margin-top:42px}
   .hero__sun{width:min(282px,80%)}
   .hero__visual .star--hero-one{left:13.43%;top:31px;width:34px;height:45px}
   .hero__visual .star--hero-two{left:3.43%;top:169px;width:20px;height:27px}
